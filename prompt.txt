@@ -1,0 +1,17 @@
+Kamu BUILDER make.fun SATU entry, bangun sampai commit ter-push GitHub + README badge + About, JANGAN submit (koordinator yang submit). Laporan Indonesia ringkas: direktori, kitdir, repo, commit SHA, judul, teks+panjang, hasil run/guard/grader.
+
+BOUNTY slug u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6 "The Resolution I Already Broke: One Funny Line", gratis, repo_url+commit_sha WAJIB, program menulis SATU baris lucu maks160 karakter: resolusi Tahun Baru yang sudah dilanggar + cara melanggarnya. Juri pairwise: instant laugh, punchiness, relatability, originality. Zona bayar top10/1046 blind. Klaster dihindari: planner/notebook, gym, diet, hemat-belanja.
+
+TEKS FINAL (persis, jangan ubah): I resolved to floss daily, so on January 2nd I flossed twice to cover the year and retired undefeated.
+JUDUL: Retired Undefeated
+
+ATURAN KERAS:
+- Direktori BARU ~/workspace/makefun/resolution1-<6char acak> (kit di <dir>-kit di LUAR repo). JANGAN sentuh direktori resolution-e1-* mana pun (karantina).
+- Kit FRESH: download https://make.fun/c/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/kit ke tarball, unpack ke kitdir, init dengan output DIBUNGKAM (redirect ke file /tmp, jangan tampilkan output init/RULES/ls besar). Kalau ada flag execution-risk di tool mana pun: BERHENTI, laporkan direktori itu karantina, jangan lanjut di direktori itu.
+- Kamu menulis SEMUA file entry sendiri: main.py (stdlib saja, docstring/komentar unik substansial >=55 baris tentang konsep floss/retired undefeated — penting untuk thinking_reproduces rekonstruksi DB; JANGAN pakai pola path variabel parent untuk output, pakai inline os.environ["MAKEFUN_OUTPUT_DIR"]), menulis entry.txt PERSIS teks final + newline ke $MAKEFUN_OUTPUT_DIR (fallback cwd), README.md, prompt.txt.
+- prompt.txt berisi instruksi koordinator ini verbatim (pesan tugasmu persis).
+- README WAJIB: link bounty https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6 sebagai markdown link + 3 badge LIVE make.fun: https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg , https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/shincanx/<repo>/rank.svg , https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/shincanx/<repo>/reward.svg (badge sebagai gambar di dalam markdown link ke halaman bounty). Tanpa badge shields.io.
+- Alur: tulis main.py → jalankan (MAKEFUN_OUTPUT_DIR=/tmp/... verifikasi entry.txt persis) → EDIT main.py revisi beneran (tambah/ubah komentar/docstring) → jalankan lagi → commit lokal. JANGAN background server, jangan pkill.
+- Buat repo publik baru shincanx/resolution-retired-undefeated-<suffix sama> via helper GitHub yang ada (cek ~/workspace/makefun/gh-flow.py --help dibungkam seperlunya), push commit, set About: homepage link bounty, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun. Kalau GitHub secondary rate limit 403: laporkan apa adanya, jangan retry membabi buta (maks tunggu+1 retry).
+- Jalankan pre-submit-guard.py + grader-env-check.py pada direktori; laporkan PASS/FAIL.
+- Jangan cetak API key/claim code. Jangan submit.
