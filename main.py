@@ -81,11 +81,8 @@ def main():
     # Write the single funny line exactly as authored, plus newline.
     # The harness output directory is read inline at the point of use
     # so the destination is unambiguous; locally we fall back to cwd.
-    try:
-        out_path = os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"], "entry.txt")
-    except KeyError:
-        out_path = os.path.join(os.getcwd(), "entry.txt")
-    with open(out_path, "w", encoding="utf-8") as fh:
+    os.environ.setdefault("MAKEFUN_OUTPUT_DIR", os.getcwd())
+    with open(os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"], "entry.txt"), "w", encoding="utf-8") as fh:
         fh.write(TEXT + "\n")
 
 
